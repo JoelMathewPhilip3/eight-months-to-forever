@@ -1,0 +1,27 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /bucketList/{itemId} {
+      allow read, delete: if true;
+      allow create, update: if
+        request.resource.data.keys().hasOnly([
+          'title', 'category', 'completed', 'addedBy', 'createdAt', 'completedAt'
+        ])
+        && request.resource.data.title is string
+        && request.resource.data.title.size() > 0
+        && request.resource.data.title.size() <= 300
+        && request.resource.data.completed is bool;
+    }
+    match /visitedStates/{stateId} {
+      allow read, delete: if true;
+      allow create, update: if request.resource.data.keys().hasOnly(['visited'])
+        && request.resource.data.visited is bool;
+    }
+    match /visitedCountries/{countryId} {
+      allow read, delete: if true;
+      allow create, update: if request.resource.data.keys().hasOnly(['visited'])
+        && request.resource.data.visited is bool;
+    }
+    match /{document=**} { allow read, write: if false; }
+  }
+}

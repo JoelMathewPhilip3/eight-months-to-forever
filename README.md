@@ -1,4 +1,4 @@
-# Eight Months Down, Forever to Go — V5.0
+# Eight Months Down, Forever to Go — V6.0
 
 Extract the ZIP and upload its contents directly to the repository root, replacing existing files and merging assets. Keep index.html, all CSS and JavaScript files, and assets together. No build step. Disable Desktop site on your phone.
 
@@ -10,3 +10,17 @@ Privacy: GitHub Pages may publicly expose personal photographs, private messages
 
 ## V5.0 update
 Chapter V contains 18 story scenes plus its introduction, nine optimized images, the original speech transcription and screenshot, original proposal video, supplied piano audio, ring reveal, heartbeat interaction, and fixed anniversary countdown. Chapter VI is a placeholder. Swipe and Next/Back now advance exactly one page, independent of discovery status; interactive jump buttons remain available. Audio is paused on page changes and video playback. The supplied piano recording should only be deployed if you have permission to publish it. Video and audio were remuxed without re-encoding. Browser navigation was blocked; isolated inline Chromium tests at three mobile viewport sizes traversed all 68 page states and exercised the completed Chapter IV forward swipe, heartbeat and ring reveals. Actual media loading, playback, animations and physical-device layout remain to be tested after deployment. Chapter-specific styling is limited to Chapter V; earlier approved designs were retained. Keep V4.0 as a backup.
+
+## V6.0 update
+Chapter VI contains 16 story scenes plus its introduction, two original travel photographs (optimized without facial changes), original SVG destination illustrations, a Natural Earth public-domain world map, digital passport, 50-state checklist, 27 initial dreams, and a shared dream editor. Chapter VII is an introduction placeholder. Previous page numbers through Chapter V are unchanged. The cover and contents menu both link directly to the shared bucket list (page 82).
+
+### Firebase setup and verification
+- Website hosting remains GitHub Pages. No npm, Firebase Hosting, authentication, or paid billing is needed for this implementation.
+- The Firebase web configuration is embedded in chapter6.js. It is public client configuration, not a service-account secret.
+- In Firebase Console > Firestore Database > Rules, publish the contents of firestore.rules (if you have not already published the agreed rules). Uploading the file to GitHub does not publish rules in Firebase.
+- Open the deployed website on two separate devices. Use the cover shortcut to add a harmless test dream on one, confirm that it appears on the other, edit it, mark it complete, and remove it. Also test a state and country stamp, then undo the test selections.
+- The 27 original dreams are initially displayed from the website itself. Their changes are written individually to bucketList. Removing an original item writes a removal marker, so it does not reappear on another device. Custom items are deleted normally. The storybook narrative is not changed by deleting a shared checklist item.
+- Local storage keeps an unsent-change queue. Pending changes are sent when the connection is available; refresh the site if the Firebase SDK cannot load or if rules have been changed. Do not clear browser data while changes are queued. Concurrent edits to the same item use last-write-wins behavior. The sync indicator reports cloud errors rather than claiming a successful save.
+- Open Firestore rules intentionally let strangers read, change or delete the specified collections if they discover the project. They are not a privacy or abuse-prevention mechanism. Do not store confidential information. GitHub Pages also exposes its static media. Firebase access and quota use should be monitored.
+
+Validation: all 85 page states (0–84) and add/edit/complete/remove dream, state and country tracker interactions were tested in an isolated Chromium preview at 320×568, 390×650, and 412×800. The Firebase network connection and durable local storage on an actual hosted origin were not tested in that isolated preview. Direct local-file browser navigation was blocked. The shared database has not been modified by the build process. Verify real synchronization on the deployed site. Scenic destination illustrations are original vector graphics rather than stock photos. Keep V5.0 as a backup.
