@@ -5,12 +5,16 @@ service cloud.firestore {
       allow read, delete: if true;
       allow create, update: if
         request.resource.data.keys().hasOnly([
-          'title', 'category', 'completed', 'addedBy', 'createdAt', 'completedAt'
+          'title', 'category', 'completed', 'addedBy', 'createdAt', 'completedAt', 'description', 'imageData'
         ])
         && request.resource.data.title is string
         && request.resource.data.title.size() > 0
         && request.resource.data.title.size() <= 300
-        && request.resource.data.completed is bool;
+        && request.resource.data.completed is bool
+        && request.resource.data.get('description', '') is string
+        && request.resource.data.get('description', '').size() <= 2000
+        && request.resource.data.get('imageData', '') is string
+        && request.resource.data.get('imageData', '').size() <= 700000;
     }
     match /visitedStates/{stateId} {
       allow read, delete: if true;
