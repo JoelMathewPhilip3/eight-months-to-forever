@@ -1,9 +1,9 @@
-# Eight Months Down, Forever to Go — V3.0
+# Eight Months Down, Forever to Go — V4.0
 
-Extract this archive and upload its contents directly to the repository root. Replace existing files, merge assets, and keep index.html, chapter2.css, chapter2.js, storybook.css and storybook.js together. No build step. Disable Desktop site on your phone.
+Extract the ZIP and upload its contents directly to the repository root, replacing existing files and merging assets. Keep index.html, all CSS and JavaScript files, and assets together. No build step. Disable Desktop site on your phone.
 
-V3 adds the storybook cover, chapter introductions I–III, reversible 3D page transitions, optional synthesized page rustle, swipe navigation, contents menu, local reading bookmark, six interactive letter reveals and a three-page cinematic closing. Chapter IV is a placeholder, not a finished chapter. Prior chapter content and galleries are retained. Seven Chapter 3 pictures are optimized WebP copies without facial retouching. Portrait layouts place a short reflection beside the image. Reduced-motion settings bypass the page-turn animation.
+V4 includes Chapters I–IV, the existing storybook transitions and bookmarks, approved Chapter III text corrections, eight interactive memories, two original dance clips (H.264/AAC, fast-start remuxed without re-encoding), seven optimized WebP pictures, and the St. Thomas reassurance and cinematic closing. Chapter V is an introduction placeholder; Chapters V–VII and final music/polish remain to be completed. The original Chapters I–II text and galleries are retained. The detailed travel and family promises are reserved for Chapters VI and VII.
 
-Testing: JavaScript syntax checks and isolated Chromium preview with inline source and Chapter 3 image data, navigation from cover to Chapter IV, six letter reveals and image decoding. Direct file and server navigation were blocked by the test environment; actual GitHub Pages deployment, phone and audio testing are still needed.
+Testing: JavaScript syntax, ZIP integrity, full video/audio decoding with FFmpeg, isolated Chromium preview with inline CSS/JS and Chapter III–IV image data at 320×568, 390×650 and 412×800, page navigation and care package/gift/peacekeeper reveals. No vertical overflow measured in Chapter III–IV scenes at those sizes. Browser navigation to the local site was unavailable in this environment; actual phone, deployed media playback and audio tests remain necessary.
 
-Privacy: GitHub Pages may publicly expose personal photographs, messages, employment badges and reserved images. Review consent and hosting visibility before publishing. Keep a separate backup.
+Privacy: GitHub Pages may publicly expose personal photographs, private messages and videos of friends. Review consent and hosting visibility before publishing. Keep a backup of V3.0.
