@@ -1,4 +1,4 @@
-# Eight Months Down, Forever to Go — V4.0
+# Eight Months Down, Forever to Go — V5.0
 
 Extract the ZIP and upload its contents directly to the repository root, replacing existing files and merging assets. Keep index.html, all CSS and JavaScript files, and assets together. No build step. Disable Desktop site on your phone.
 
@@ -7,3 +7,6 @@ V4 includes Chapters I–IV, the existing storybook transitions and bookmarks, a
 Testing: JavaScript syntax, ZIP integrity, full video/audio decoding with FFmpeg, isolated Chromium preview with inline CSS/JS and Chapter III–IV image data at 320×568, 390×650 and 412×800, page navigation and care package/gift/peacekeeper reveals. No vertical overflow measured in Chapter III–IV scenes at those sizes. Browser navigation to the local site was unavailable in this environment; actual phone, deployed media playback and audio tests remain necessary.
 
 Privacy: GitHub Pages may publicly expose personal photographs, private messages and videos of friends. Review consent and hosting visibility before publishing. Keep a backup of V3.0.
+
+## V5.0 update
+Chapter V contains 18 story scenes plus its introduction, nine optimized images, the original speech transcription and screenshot, original proposal video, supplied piano audio, ring reveal, heartbeat interaction, and fixed anniversary countdown. Chapter VI is a placeholder. Swipe and Next/Back now advance exactly one page, independent of discovery status; interactive jump buttons remain available. Audio is paused on page changes and video playback. The supplied piano recording should only be deployed if you have permission to publish it. Video and audio were remuxed without re-encoding. Browser navigation was blocked; isolated inline Chromium tests at three mobile viewport sizes traversed all 68 page states and exercised the completed Chapter IV forward swipe, heartbeat and ring reveals. Actual media loading, playback, animations and physical-device layout remain to be tested after deployment. Chapter-specific styling is limited to Chapter V; earlier approved designs were retained. Keep V4.0 as a backup.
