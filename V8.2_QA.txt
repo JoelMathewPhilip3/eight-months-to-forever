@@ -1,0 +1,369 @@
+{
+  "layout": [
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "failures": [],
+      "scroll": [
+        [
+          70,
+          [
+            [
+              "c6body",
+              12,
+              "auto"
+            ]
+          ]
+        ],
+        [
+          81,
+          [
+            [
+              "c6body",
+              5,
+              "auto"
+            ]
+          ]
+        ],
+        [
+          82,
+          [
+            [
+              "c6body",
+              280,
+              "auto"
+            ]
+          ]
+        ]
+      ],
+      "errors": [],
+      "missing": [],
+      "bookmark": true,
+      "swipe": true,
+      "countdown_before": [
+        "20d 14h 46m 38s",
+        "23d 14h 46m 38s"
+      ],
+      "countdown_after": [
+        "Since engagement: 4d 0h 0m 0s",
+        "Married for 1d 0h 0m 0s"
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        650
+      ],
+      "failures": [],
+      "scroll": [
+        [
+          82,
+          [
+            [
+              "c6body",
+              249,
+              "auto"
+            ]
+          ]
+        ]
+      ],
+      "errors": [],
+      "missing": [],
+      "bookmark": true,
+      "swipe": true,
+      "countdown_before": [
+        "20d 14h 46m 34s",
+        "23d 14h 46m 34s"
+      ],
+      "countdown_after": [
+        "Since engagement: 4d 0h 0m 0s",
+        "Married for 1d 0h 0m 0s"
+      ]
+    },
+    {
+      "viewport": [
+        412,
+        800
+      ],
+      "failures": [],
+      "scroll": [
+        [
+          82,
+          [
+            [
+              "c6body",
+              208,
+              "auto"
+            ]
+          ]
+        ]
+      ],
+      "errors": [],
+      "missing": [],
+      "bookmark": true,
+      "swipe": true,
+      "countdown_before": [
+        "20d 14h 46m 31s",
+        "23d 14h 46m 31s"
+      ],
+      "countdown_after": [
+        "Since engagement: 4d 0h 0m 0s",
+        "Married for 1d 0h 0m 0s"
+      ]
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "failures": [],
+      "scroll": [
+        [
+          82,
+          [
+            [
+              "c6body",
+              145,
+              "auto"
+            ]
+          ]
+        ]
+      ],
+      "errors": [],
+      "missing": [],
+      "bookmark": true,
+      "swipe": true,
+      "countdown_before": [
+        "20d 14h 46m 27s",
+        "23d 14h 46m 27s"
+      ],
+      "countdown_after": [
+        "Since engagement: 4d 0h 0m 0s",
+        "Married for 1d 0h 0m 0s"
+      ]
+    }
+  ],
+  "audio": {
+    "silent_on_open": [
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 0
+      },
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 0
+      },
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 0
+      },
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 0
+      }
+    ],
+    "manual_pause": [
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 1.836163
+      },
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 0
+      },
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 0
+      },
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 0
+      }
+    ],
+    "controls": 1,
+    "navigation_failures": [],
+    "zoom_postcard": true,
+    "zoom_final": true,
+    "first_track": [
+      {
+        "paused": false,
+        "volume": 0.35,
+        "error": null,
+        "time": 1.566062
+      },
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 0
+      },
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 0
+      },
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 0
+      }
+    ],
+    "second_track": [
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 3.346809
+      },
+      {
+        "paused": false,
+        "volume": 0.35,
+        "error": null,
+        "time": 1.539549
+      },
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 0
+      },
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 0
+      }
+    ],
+    "video": {
+      "paused": false,
+      "error": null,
+      "time": 1.044878
+    },
+    "during_video": [
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 3.346809
+      },
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 1.644125
+      },
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 0
+      },
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 0
+      }
+    ],
+    "after_video": [
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 3.346809
+      },
+      {
+        "paused": false,
+        "volume": 0.35,
+        "error": null,
+        "time": 3.021346
+      },
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 0
+      },
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 0
+      }
+    ],
+    "final_track": [
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 3.346809
+      },
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 3.681103
+      },
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 0
+      },
+      {
+        "paused": false,
+        "volume": 0.35,
+        "error": null,
+        "time": 1.143212
+      }
+    ],
+    "book_closed": [
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 3.346809
+      },
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 3.681103
+      },
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 0
+      },
+      {
+        "paused": true,
+        "volume": 0,
+        "error": null,
+        "time": 1.361654
+      }
+    ],
+    "errors": []
+  },
+  "limitations": "Isolated Chromium document, thumbnails, simulated local storage, reduced motion, autoplay restrictions disabled; actual HTTPS PWA installation, service worker caching, Firebase, physical device and WhatsApp preview not tested."
+}

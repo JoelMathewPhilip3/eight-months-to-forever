@@ -1,0 +1,179 @@
+V8.1 validation record
+
+Isolated Chromium preview; real image thumbnails, reduced motion, simulated localStorage; remote Firebase requests blocked.
+[320, 568]: 107 states; bounds/navigation failures 0; page errors 0; resume True; swipe True; scroll [[70, [['c6body', 12, 'auto']]], [81, [['c6body', 5, 'auto']]], [82, [['c6body', 280, 'auto']]]]; elapsed countdown ['Since engagement: 4d 0h 0m 0s', 'Married for 1d 0h 0m 0s']
+[390, 650]: 107 states; bounds/navigation failures 0; page errors 0; resume True; swipe True; scroll [[82, [['c6body', 249, 'auto']]]]; elapsed countdown ['Since engagement: 4d 0h 0m 0s', 'Married for 1d 0h 0m 0s']
+[412, 800]: 107 states; bounds/navigation failures 0; page errors 0; resume True; swipe True; scroll [[82, [['c6body', 208, 'auto']]]]; elapsed countdown ['Since engagement: 4d 0h 0m 0s', 'Married for 1d 0h 0m 0s']
+[1440, 900]: 107 states; bounds/navigation failures 0; page errors 0; resume True; swipe True; scroll [[82, [['c6body', 145, 'auto']]]]; elapsed countdown ['Since engagement: 4d 0h 0m 0s', 'Married for 1d 0h 0m 0s']
+
+Additional browser checks (native audio, short original dance sample):
+{
+  "navigation_failures": [],
+  "zoom_postcard": true,
+  "zoom_final": true,
+  "first_track": [
+    {
+      "paused": false,
+      "volume": 0.35,
+      "error": null,
+      "time": 3.255336
+    },
+    {
+      "paused": true,
+      "volume": 0,
+      "error": null,
+      "time": 2.006879
+    },
+    {
+      "paused": true,
+      "volume": 0,
+      "error": null,
+      "time": 1.759601
+    },
+    {
+      "paused": true,
+      "volume": 0,
+      "error": null,
+      "time": 1.459393
+    }
+  ],
+  "second_track": [
+    {
+      "paused": true,
+      "volume": 0,
+      "error": null,
+      "time": 3.965478
+    },
+    {
+      "paused": false,
+      "volume": 0.35,
+      "error": null,
+      "time": 3.615837
+    },
+    {
+      "paused": true,
+      "volume": 0,
+      "error": null,
+      "time": 1.759601
+    },
+    {
+      "paused": true,
+      "volume": 0,
+      "error": null,
+      "time": 1.459393
+    }
+  ],
+  "video": {
+    "paused": false,
+    "error": null,
+    "time": 1.030814
+  },
+  "during_video": [
+    {
+      "paused": true,
+      "volume": 0,
+      "error": null,
+      "time": 3.965478
+    },
+    {
+      "paused": true,
+      "volume": 0,
+      "error": null,
+      "time": 3.689415
+    },
+    {
+      "paused": true,
+      "volume": 0,
+      "error": null,
+      "time": 1.759601
+    },
+    {
+      "paused": true,
+      "volume": 0,
+      "error": null,
+      "time": 1.459393
+    }
+  ],
+  "after_video": [
+    {
+      "paused": true,
+      "volume": 0,
+      "error": null,
+      "time": 3.965478
+    },
+    {
+      "paused": false,
+      "volume": 0.35,
+      "error": null,
+      "time": 4.967601
+    },
+    {
+      "paused": true,
+      "volume": 0,
+      "error": null,
+      "time": 1.759601
+    },
+    {
+      "paused": true,
+      "volume": 0,
+      "error": null,
+      "time": 1.459393
+    }
+  ],
+  "final_track": [
+    {
+      "paused": true,
+      "volume": 0,
+      "error": null,
+      "time": 3.965478
+    },
+    {
+      "paused": true,
+      "volume": 0,
+      "error": null,
+      "time": 5.625604
+    },
+    {
+      "paused": true,
+      "volume": 0,
+      "error": null,
+      "time": 1.759601
+    },
+    {
+      "paused": false,
+      "volume": 0.35,
+      "error": null,
+      "time": 2.700548
+    }
+  ],
+  "book_closed": [
+    {
+      "paused": true,
+      "volume": 0,
+      "error": null,
+      "time": 3.965478
+    },
+    {
+      "paused": true,
+      "volume": 0,
+      "error": null,
+      "time": 5.625604
+    },
+    {
+      "paused": true,
+      "volume": 0,
+      "error": null,
+      "time": 1.759601
+    },
+    {
+      "paused": true,
+      "volume": 0,
+      "error": null,
+      "time": 2.909591
+    }
+  ],
+  "errors": []
+}
+
+All 13 selected wording substitutions matched against V7.0. Original chat and proposal speech matched exactly. All 123 asset files byte-identical to V8.0. Firestore rules and Chapter VI JS byte-identical to V8.0. All four audio tracks decoded with FFmpeg. All JS syntax checked.
+Limitations: no live Firebase test, no deployed navigation, no real device testing, no persistent storage across page reload, no comprehensive visual screenshot inspection.
